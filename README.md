@@ -1,3 +1,5 @@
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
+
 Rapid BTC Call Sprint — entry for the make.fun bounty
 [u-anii-rapid-btc-call-sprint-5befcdb8](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8).
 
